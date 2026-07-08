@@ -909,7 +909,8 @@ require('lazy').setup({
     'RRethy/nvim-base16',
     priority = 1000,
     config = function()
-      vim.cmd.colorscheme 'kanso-ink'
+      -- vim.cmd.colorscheme 'kanso-ink'
+      vim.cmd.colorscheme 'base16-gruvbox-material-dark-soft'
     end,
   },
 
