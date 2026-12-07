@@ -98,7 +98,7 @@ vim.g.have_nerd_font = true
 --  For more options, you can see `:help option-list`
 
 -- Make line numbers default
---vim.o.number = true
+vim.o.number = true
 -- You can also add relative line numbers, to help with jumping.
 --  Experiment for yourself to see if you like it!
 vim.o.relativenumber = true
@@ -910,7 +910,7 @@ require('lazy').setup({
     priority = 1000,
     config = function()
       -- vim.cmd.colorscheme 'kanso-ink'
-      vim.cmd.colorscheme 'base16-gruvbox-material-dark-soft'
+      vim.cmd.colorscheme 'base16-grayscale-dark'
     end,
   },
 
@@ -988,6 +988,7 @@ require('lazy').setup({
   --
   --  Here are some example plugins that I've included in the Kickstart repository.
   --  Uncomment any of the lines below to enable them (you will need to restart nvim).
+  --
   --
   require 'kickstart.plugins.debug',
   require 'kickstart.plugins.indent_line',
